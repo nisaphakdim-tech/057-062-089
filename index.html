@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สัตว์ป่าสงวนของไทย</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-image: url('https://png.pngtree.com/thumb_back/fw800/background/20230315/pngtree-forest-path-cartoon-background-image_1948359.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+  </style>
+</head>
+
+<body class="font-sans text-gray-800">
+
+  <!-- เมนูนำทาง -->
+<nav class="bg-green-700 bg-opacity-90 text-white p-4 shadow-md sticky top-0 z-50">
+  <div class="container mx-auto flex justify-between items-center">
+    <h1 class="text-xl font-bold">สัตว์ป่าสงวน</h1>
+    <ul class="flex space-x-4 items-center">
+      <!-- หน้าแรก -->
+      <li>
+        <a href="index.html"
+           class="inline-block text-center bg-white text-green-700 font-semibold px-4 py-2 rounded-xl shadow hover:bg-green-100 transition min-w-[180px]">
+          หน้าแรก
+        </a>
+      </li>
+
+      <!-- หมวดหมู่สัตว์ (มีเมนูย่อย) -->
+      <li class="relative group">
+        <button
+          class="inline-block text-center bg-white text-green-700 font-semibold px-4 py-2 rounded-xl shadow hover:bg-green-100 transition min-w-[180px]">
+          หมวดหมู่สัตว์
+        </button>
+        <ul
+          class="absolute left-0 top-full mt-1 bg-white text-green-800 rounded-xl shadow-lg w-full opacity-0 group-hover:opacity-100 invisible group-hover:visible transition-all duration-300 z-10">
+          <li><a href="mammals-animals.html" class="block px-4 py-2 hover:bg-green-100 rounded-t-xl">สัตว์เลี้ยงลูกด้วยนม</a></li>
+          <li><a href="wild-birds-animals.html" class="block px-4 py-2 hover:bg-green-100">สัตว์ป่าจำพวกนก</a></li>
+          <li><a href="reptiles-animals.html" class="block px-4 py-2 hover:bg-green-100">สัตว์เลื้อยคลาน</a></li>
+          <li><a href="wild-animals-fish.html" class="block px-4 py-2 hover:bg-green-100 rounded-b-xl">สัตว์ป่าจำพวกปลา</a></li>
+        </ul>
+      </li>
+
+      <!-- ติดต่อเรา -->
+      <li>
+        <a href="tailwind.html"
+           class="inline-block text-center bg-white text-green-700 font-semibold px-4 py-2 rounded-xl shadow hover:bg-green-100 transition min-w-[180px]">
+          ติดต่อเรา
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+  <!-- กรอบเนื้อหาโปร่งกลางจอ -->
+  <section class="max-w-4xl mx-auto my-10 bg-white bg-opacity-90 rounded-2xl shadow-xl p-8">
+    <h1 class="text-2xl sm:text-3xl font-bold text-green-800 mb-4 text-center">
+      ชวนรู้จัก! สมาชิกสัตว์ป่าสงวนในประเทศไทย 21 ชนิด
+    </h1>
+
+    <!-- รูปภาพหลัก -->
+    <img src="https://www.seub.or.th/seubweb/wp-content/uploads/2025/03/%E0%B8%AA%E0%B8%B1%E0%B8%95%E0%B8%A7%E0%B9%8C%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%AA%E0%B8%87%E0%B8%A7%E0%B8%99.jpg"
+         alt="ภาพธรรมชาติสัตว์ป่าไทย"
+         class="mx-auto rounded-2xl shadow-lg w-full max-w-3xl mb-6">
+
+    <!-- เนื้อหา -->
+    <div class="text-left text-base sm:text-lg leading-relaxed text-gray-700">
+
+      <p class="mb-8">
+        ตามพระราชบัญญัติสงวนและคุ้มครองสัตว์ป่า พ.ศ. 2562 
+        ได้ให้ความหมาย ‘สัตว์ป่าสงวน‘ ไว้ว่า หมายถึง 
+        สัตว์ป่าหายากหรือสัตว์ป่าที่ใกล้สูญพันธุ์ จำเป็นต้องสงวนและอนุรักษ์ไว้อย่างเข้มงวด
+      </p>
+
+      <p class="mb-8">
+        เดิมประเทศไทยมีสัตว์ป่าสงวนที่ประกาศตามพระราชบัญญัติสงวนและคุ้มครองสัตว์ป่า 
+        พ.ศ. 2535 ไว้ 15 ชนิด และวันที่ 29 พฤษภาคม 2562 
+        ได้เพิ่มสัตว์น้ำอีก 4 ชนิด ให้เป็นสัตว์ป่าสงวน 
+        และตราพระราชบัญญัติสงวนและคุ้มครองสัตว์ป่า พ.ศ. 2562 ขึ้นมาใหม่ รวมเป็น 19 ชนิด
+      </p>
+
+      <p>
+        ต่อมาเมื่อวันที่ 12 สิงหาคม 2567 
+        ออกพระราชกฤษฎีกากำหนดให้สัตว์ป่าบางชนิดเป็นสัตว์ป่าสงวน 
+        เพิ่มเติมจากที่กำหนดไว้ตามบัญชีท้ายพระราชบัญญัติสงวนและคุ้มครองสัตว์ป่า พ.ศ. 2562 
+        เพิ่มอีก 2 ชนิด ทำให้ปัจจุบันประเทศไทยมีสัตว์ป่าสงวนทั้งสิ้น 21 ชนิด ดังนี้
+      </p>
+    </div>
+   
+  </section>
+
+  <!-- ท้ายหน้า -->
+  <footer class="bg-green-700 bg-opacity-90 text-white text-center py-4 mt-10">
+    <p>© 2025 สงวนลิขสิทธิ์ | เว็บไซต์เพื่อการศึกษา</p>
+  </footer>
+
+</body>
+</html>

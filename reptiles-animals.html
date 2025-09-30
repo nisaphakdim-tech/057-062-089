@@ -1,0 +1,82 @@
+<!-- สัตว์ป่าจำพวกสัตว์เลื้อยคลาน-->
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>สัตว์ป่าสงวนของไทย</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-800 flex flex-col min-h-screen"
+style="background-image: url('https://images.rawpixel.com/image_social_landscape/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHgxNjAyMTQ5LWltYWdlLWt3eXBxYWZlLmpwZw.jpg'); 
+             background-size: cover; 
+             background-position: center; 
+             background-attachment: fixed;">
+
+  <!-- เมนูนำทาง -->
+  <nav class="bg-yellow-900 text-white p-4 shadow-md">
+  <div class="container mx-auto flex justify-between items-center">
+    <h1 class="text-xl font-bold">สัตว์ป่าจำพวกสัตว์เลื้อยคลาน</h1>
+    <ul class="flex space-x-4 items-center">
+      <!-- หน้าแรก -->
+      <li>
+        <a href="index.html"
+           class="inline-block text-center bg-white text-yellow-900 font-semibold px-4 py-2 rounded-xl shadow hover:bg-yellow-100 transition min-w-[180px]">
+          หน้าแรก
+        </a>
+      </li>
+
+      <!-- หมวดหมู่สัตว์ -->
+      <li class="relative group">
+        <button
+          class="inline-block text-center bg-white text-yellow-900 font-semibold px-4 py-2 rounded-xl shadow hover:bg-yellow-100 transition min-w-[180px]">
+          หมวดหมู่สัตว์
+        </button>
+        <ul
+          class="absolute left-0 top-full mt-1 bg-white text-yellow-900 rounded-xl shadow-lg w-full opacity-0 group-hover:opacity-100 invisible group-hover:visible transition-all duration-300 z-10">
+          <li><a href="mammals-animals.html" class="block px-4 py-2 hover:bg-yellow-100 rounded-t-xl">สัตว์เลี้ยงลูกด้วยนม</a></li>
+          <li><a href="wild-birds-animals.html" class="block px-4 py-2 hover:bg-yellow-100">สัตว์ป่าจำพวกนก</a></li>
+          <li><a href="reptiles-animals.html" class="block px-4 py-2 hover:bg-yellow-100">สัตว์ป่าจำพวกสัตว์เลื้อยคลาน</a></li>
+          <li><a href="wild-animals-fish.html" class="block px-4 py-2 hover:bg-yellow-100 rounded-b-xl">สัตว์ป่าจำพวกปลา</a></li>
+        </ul>
+      </li>
+
+      <!-- ติดต่อเรา -->
+      <li>
+        <a href="tailwind.html"
+           class="inline-block text-center bg-white text-yellow-900 font-semibold px-4 py-2 rounded-xl shadow hover:bg-yellow-100 transition min-w-[180px]">
+          ติดต่อเรา
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+  <!-- เนื้อหา -->
+  <main class="flex-grow">
+    <div class="max-w-5xl mx-auto py-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 px-4">
+      <!-- เต่ามะเฟือง -->
+      <a href="leatherback turtle.html" class="block bg-white rounded-2xl shadow-lg overflow-hidden 
+          hover:shadow-2xl transform hover:scale-105 transition duration-300 ease-out">
+        <img src="https://www.sandals.com/blog/content/images/2022/04/Turtle-Baby-Surfacing-Walking.jpg" alt="เต่ามะเฟือง" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h2 class="text-lg font-bold text-yellow-700">เต่ามะเฟือง <br>(Leatherback Turtle)</h2>
+          <p class="text-sm mt-1"></p>
+        </div>
+      </a>
+    </div>
+
+    <!-- ปุ่มกลับหน้าแรก -->
+    <div class="text-center mb-10"> 
+      <a href="index.html" class="bg-yellow-900 text-white px-4 py-2 rounded hover:bg-blue-800 transition">← กลับหน้าแรก</a>
+    </div>
+  </main>
+
+  <!-- ฟุตเตอร์ -->
+  <footer class="bg-yellow-900 text-white text-center py-4">
+  <p>© 2025 สงวนลิขสิทธิ์ | เว็บไซต์เพื่อการศึกษา</p>
+</footer>
+
+</body>
+</html>
